@@ -34,29 +34,25 @@
   <rect x="24" y="52" width="792" height="1.5" fill="url(#neonLine)"/>
 
   <!-- Metric Boxes (4 columns) -->
-  <!-- Box 1 -->
   <rect x="24" y="68" width="186" height="66" rx="8" fill="#070d1a" stroke="#1e293b"/>
   <text x="36" y="87" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">ACADEMIC INDEX</text>
   <text x="36" y="113" fill="#00f0ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="800">8.80 / 10</text>
   <text x="36" y="126" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">B.Tech CSE · VCE '28</text>
 
-  <!-- Box 2 -->
   <rect x="226" y="68" width="186" height="66" rx="8" fill="#070d1a" stroke="#1e293b"/>
   <text x="238" y="87" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">ALGORITHMIC VOLUME</text>
   <text x="238" y="113" fill="#00ffa3" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="800">1,000+</text>
   <text x="238" y="126" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">DSA Problems Solved</text>
 
-  <!-- Box 3 -->
   <rect x="428" y="68" width="186" height="66" rx="8" fill="#070d1a" stroke="#1e293b"/>
   <text x="440" y="87" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">PRODUCTION REPOS</text>
   <text x="440" y="113" fill="#a78bfa" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="800">12 / 12 LIVE</text>
   <text x="440" y="126" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">GitHub Pages &amp; Render</text>
 
-  <!-- Box 4 -->
   <rect x="630" y="68" width="186" height="66" rx="8" fill="#070d1a" stroke="#1e293b"/>
   <text x="642" y="87" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">NATIONAL HONORS</text>
-  <text x="642" y="113" fill="#fbbf24" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18.5" font-weight="800">SIH '26 FINALIST</text>
-  <text x="642" y="126" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="8.6">NTRO · TechHorizon #2</text>
+  <text x="642" y="113" fill="#fbbf24" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="800">SIH '26 FINAL</text>
+  <text x="642" y="126" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">NTRO · TechHorizon #2</text>
 
   <!-- Bottom Telemetry Strip -->
   <rect x="24" y="148" width="792" height="36" rx="7" fill="#060a14" stroke="#1e293b"/>

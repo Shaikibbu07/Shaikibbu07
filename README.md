@@ -16,7 +16,7 @@
 
 <br/><br/>
 
-<img src="assets/cyber-dossier.svg" width="100%" alt="Operator Engineering Dossier" />
+<img src="assets/cyber-dossier-v2.svg" width="100%" alt="Operator Engineering Dossier" />
 
 </div>
 
