@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:0f172a,100:0891b2&height=210&section=header&text=SHAIK%20IBRAHEEM&fontSize=44&fontColor=00f0ff&fontAlignY=37&desc=JAVA%20%26%20BACKEND%20ARCHITECT%20%7C%20FULL-STACK%20ENGINEER%20%7C%20CYBERSECURITY%20BUILDER&descAlignY=57&descSize=12&descColor=cbd5e1" width="100%" alt="Shaik Ibraheem Header" />
+<img src="assets/cyber-hero.svg" width="100%" alt="Shaik Ibraheem Header" />
 
 <a href="https://shaikibbu07.github.io/portfolio/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&pause=1100&color=00F0FF&center=true&vCenter=true&width=760&lines=%3E+SIH+2026+Finalist+%2F%2F+NTRO+Dark+Web+Threat+Intelligence+(SIH26151);%3E+Java+17+%26+Spring+Boot+3+%2F%2F+Modular+Backend+%26+JWT+Security;%3E+CyberGuard+AI+%2F%2F+26-D+ML+Phishing+%26+Knowledge+Graph+SOC;%3E+1000%2B+DSA+Solved+%2F%2F+B.Tech+CSE+'28+(8.80+CGPA)+%C2%B7+Hyderabad%2C+IN" alt="Typing Telemetry" />
@@ -147,6 +147,6 @@ milestones:
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:0f172a,100:060913&height=110&section=footer&text=ENGINEERED%20FOR%20SCALE%20%E2%80%A2%20BUILT%20FOR%20SECURITY&fontSize=13&fontColor=00f0ff&fontAlignY=68" width="100%" alt="Cyber Footer" />
+<img src="assets/cyber-footer.svg" width="100%" alt="Cyber Footer" />
 
 </div>

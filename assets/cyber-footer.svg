@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="72" viewBox="0 0 840 72" role="img" aria-label="Shaik Ibraheem Cyber Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#06283d"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#00ffa3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="72" rx="12" fill="url(#footBg)" stroke="#1e3a5f" stroke-width="1"/>
+  <rect x="80" y="16" width="680" height="1.5" fill="url(#footLine)"/>
+  <text x="420" y="44" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="2.2" text-anchor="middle">ENGINEERED FOR SCALE • BUILT FOR SECURITY • SHAIKIBBU07</text>
+</svg>
