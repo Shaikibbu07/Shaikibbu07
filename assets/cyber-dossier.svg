@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="205" viewBox="0 0 840 205" role="img" aria-label="Shaik Ibraheem Engineering Dossier">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#0b1222"/>
+      <stop offset="100%" stop-color="#081b2e"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00f0ff" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#7c3aed" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00ffa3" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="840" height="205" rx="14" fill="url(#bgGrad)" stroke="#1e3a5f" stroke-width="1.2"/>
+  <rect width="840" height="205" rx="14" fill="url(#grid)"/>
+
+  <!-- HUD Corner Brackets -->
+  <path d="M 14 28 L 14 14 L 28 14" fill="none" stroke="#00f0ff" stroke-width="2"/>
+  <path d="M 812 14 L 826 14 L 826 28" fill="none" stroke="#00f0ff" stroke-width="2"/>
+  <path d="M 14 177 L 14 191 L 28 191" fill="none" stroke="#00ffa3" stroke-width="2"/>
+  <path d="M 812 191 L 826 191 L 826 177" fill="none" stroke="#00ffa3" stroke-width="2"/>
+
+  <!-- Header Bar -->
+  <circle cx="34" cy="34" r="4.5" fill="#00ffa3"/>
+  <text x="48" y="38" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">SYS.DOSSIER // SHAIKIBBU07 — ACTIVE OPERATOR PROFILE</text>
+  <rect x="665" y="23" width="148" height="21" rx="5" fill="#052e26" stroke="#00ffa3" stroke-opacity="0.5"/>
+  <text x="739" y="37" fill="#00ffa3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">STATUS: SDE READY</text>
+
+  <rect x="24" y="52" width="792" height="1.5" fill="url(#neonLine)"/>
+
+  <!-- Metric Boxes (4 columns) -->
+  <!-- Box 1 -->
+  <rect x="24" y="68" width="186" height="66" rx="8" fill="#070d1a" stroke="#1e293b"/>
+  <text x="38" y="88" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">ACADEMIC INDEX</text>
+  <text x="38" y="114" fill="#00f0ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="800">8.80 / 10</text>
+  <text x="38" y="127" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.5">B.Tech CSE · VCE '28</text>
+
+  <!-- Box 2 -->
+  <rect x="226" y="68" width="186" height="66" rx="8" fill="#070d1a" stroke="#1e293b"/>
+  <text x="240" y="88" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">ALGORITHMIC VOLUME</text>
+  <text x="240" y="114" fill="#00ffa3" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="800">1,000+</text>
+  <text x="240" y="127" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.5">DSA Problems Solved</text>
+
+  <!-- Box 3 -->
+  <rect x="428" y="68" width="186" height="66" rx="8" fill="#070d1a" stroke="#1e293b"/>
+  <text x="442" y="88" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">PRODUCTION REPOS</text>
+  <text x="442" y="114" fill="#a78bfa" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="800">12 / 12 LIVE</text>
+  <text x="442" y="127" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.5">GitHub Pages &amp; Render</text>
+
+  <!-- Box 4 -->
+  <rect x="630" y="68" width="186" height="66" rx="8" fill="#070d1a" stroke="#1e293b"/>
+  <text x="644" y="88" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">NATIONAL HONORS</text>
+  <text x="644" y="114" fill="#fbbf24" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="800">SIH '26 FINAL</text>
+  <text x="644" y="127" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.5">NTRO SIH26151 · TechHorizon #2</text>
+
+  <!-- Bottom Telemetry Strip -->
+  <rect x="24" y="148" width="792" height="36" rx="7" fill="#060a14" stroke="#1e293b"/>
+  <text x="38" y="170" fill="#00ffa3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">root@shaikibbu07:~$</text>
+  <text x="176" y="170" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">focus --stack "Java 17 · Spring Boot 3 · PostgreSQL · React/TS · FastAPI · ML Threat Defense"</text>
+</svg>
